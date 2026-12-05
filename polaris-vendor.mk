@@ -43,7 +43,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/polaris/proprietary/vendor/etc/hdr_config.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/hdr_config.cfg \
     vendor/xiaomi/polaris/proprietary/vendor/etc/init/android.hardware.gnss@2.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss@2.0-service-qti.rc \
     vendor/xiaomi/polaris/proprietary/vendor/etc/init/android.hardware.keymaster@3.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@3.0-service-qti.rc \
-    vendor/xiaomi/polaris/proprietary/vendor/etc/init/vendor.qti.secure_element@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.secure_element@1.0-service.rc \
     vendor/xiaomi/polaris/proprietary/vendor/etc/sdr_config.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/sdr_config.cfg \
     vendor/xiaomi/polaris/proprietary/vendor/etc/sensors/config/adux1050_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/adux1050_0.json \
     vendor/xiaomi/polaris/proprietary/vendor/etc/sensors/config/adux1050_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/adux1050_1.json \
@@ -211,7 +210,6 @@ PRODUCT_PACKAGES += \
     libvidhance \
     android.hardware.gnss@2.0-impl-qti \
     android.hardware.keymaster@3.0-impl-qti \
-    android.hardware.secure_element@1.0-impl \
     fingerprint.fpc.sdm845 \
     fingerprint.goodix.sdm845 \
     vendor.qti.gnss@3.0-impl \
@@ -261,7 +259,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss@3.0-service.xml \
     android.hardware.gnss@2.0-service-qti \
     android.hardware.keymaster@3.0-service-qti \
-    vendor.qti.secure_element@1.0-service \
     loc_launcher \
     lowi-server \
     mlid \
