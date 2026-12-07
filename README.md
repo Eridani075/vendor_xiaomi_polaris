@@ -1,6 +1,6 @@
 # Proprietary Vendor Blobs for Xiaomi Mi MIX 2S (`polaris`)
 
-Maintained for **uwuAOSP 17.0** (Android 17, Linux 4.19) as an independent repository with full Git history preserved.
+Maintained for **Android 17** (Linux 4.19) as an independent repository with full Git history preserved.
 
 ## Upstream & Credits
 
